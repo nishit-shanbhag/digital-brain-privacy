@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Brain | Your Offline-First Second Brain</title>
+    <meta name="description" content="Capture, organize, and query your thoughts with on-device AI. Complete privacy, zero cloud lock-in.">
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --bg-deep: #0D0D1A;
+            --surface-dark: #1A1A2E;
+            --accent-purple: #9D4EDD;
+            --accent-purple-hover: #7B2CBF;
+            --text-primary: #FFFFFF;
+            --text-secondary: #A0A0B0;
+            --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-deep);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Container & Layout */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 32px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--accent-purple), #C77DFF);
+            border-radius: 8px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 100px 0 80px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(to right, #C77DFF, var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin-bottom: 40px;
+        }
+
+        .cta-button {
+            background-color: var(--accent-purple);
+            color: white;
+            padding: 16px 32px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .cta-button:hover {
+            background-color: var(--accent-purple-hover);
+        }
+
+        /* Features Grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            padding: 60px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-card {
+            background-color: var(--surface-dark);
+            padding: 32px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px 0;
+            margin-top: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--text-primary);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1.1rem; }
+            footer { flex-direction: column; gap: 16px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav>
+        <div class="logo">
+            <div class="logo-icon"></div>
+            Digital Brain
+        </div>
+        <div class="footer-links">
+            <a href="privacy.html">Privacy</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Your offline-first<br><span>Second Brain.</span></h1>
+        <p>Capture, organize, and query your thoughts with on-device AI. Complete privacy, zero cloud lock-in.</p>
+        <a href="#" class="cta-button">Coming soon to Google Play</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>🔒 100% Local Privacy</h3>
+            <p>Your notes live in an SQLite database on your device. Nothing leaves your phone unless you explicitly want it to. True offline-first architecture.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🧠 Bring Your Own AI</h3>
+            <p>Connect your personal Gemini API key. Ask questions, auto-categorize notes, and synthesize new ideas securely without paying monthly AI subscriptions.</p>
+        </div>
+        <div class="feature-card">
+            <h3>☁️ Encrypted Backups</h3>
+            <p>Generate your own master key. Digital Brain encrypts your entire database locally with AES-256-GCM before backing it up to a hidden folder in your Google Drive.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div>&copy; 2026 Digital Brain. All rights reserved.</div>
+        <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="mailto:nishit.shanbhag@gmail.com">Contact</a>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
