@@ -39,4 +39,4 @@ We reserve the right to modify these Terms at any time. If we make material chan
 
 ## 8. Contact Us
 If you have any questions about these Terms, please contact us at:
-**[Your Support Email Address]**
+nishit.shanbhag@gmail.com
